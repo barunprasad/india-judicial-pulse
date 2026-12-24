@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-23T08:46:59.612Z",
+    "fetched_at": "2026-12-24T08:51:38.491Z",
     "sources": [
       {
         "level": "district",
@@ -23,53 +23,53 @@
     "scope": "national",
     "court_levels": 3,
     "pending": {
-      "total": 60121618,
-      "civil": 15870180,
-      "criminal": 44251438
+      "total": 60113674,
+      "civil": 15860330,
+      "criminal": 44253344
     },
     "last_month": {
       "instituted": {
-        "total": 2194374,
-        "civil": 318422,
-        "criminal": 1876030
+        "total": 2194951,
+        "civil": 318560,
+        "criminal": 1876470
       },
       "disposed": {
-        "total": 1299907,
-        "civil": 280774,
-        "criminal": 1019197
+        "total": 1300439,
+        "civil": 280862,
+        "criminal": 1019643
       },
-      "monthly_clearance_rate_pct": 59.24,
-      "net_backlog_change": 894467
+      "monthly_clearance_rate_pct": 59.25,
+      "net_backlog_change": 894512
     },
     "age_profile": {
       "under_1yr": {
-        "civil": 6383748,
-        "criminal": 19355384,
-        "total": 25739132,
+        "civil": 6390476,
+        "criminal": 19376436,
+        "total": 25766912,
         "pct_of_pending": 43
       },
       "y1_to_3": {
-        "civil": 3343286,
-        "criminal": 8603796,
-        "total": 11947082,
+        "civil": 3337003,
+        "criminal": 8596952,
+        "total": 11933955,
         "pct_of_pending": 20
       },
       "y3_to_5": {
-        "civil": 1904033,
-        "criminal": 5159230,
-        "total": 7063263,
+        "civil": 1900757,
+        "criminal": 5155955,
+        "total": 7056712,
         "pct_of_pending": 12
       },
       "y5_to_10": {
-        "civil": 2414868,
-        "criminal": 6791683,
-        "total": 9206551,
+        "civil": 2410629,
+        "criminal": 6785430,
+        "total": 9196059,
         "pct_of_pending": 15
       },
       "above_10yr": {
-        "civil": 1751004,
-        "criminal": 4321716,
-        "total": 6072720,
+        "civil": 1748224,
+        "criminal": 4318946,
+        "total": 6067170,
         "pct_of_pending": 10
       }
     },
@@ -78,8 +78,8 @@
       "pct_pending_over_5yr": 25
     },
     "litigants": {
-      "senior_citizen_filed": 3374396,
-      "women_filed": 3993917
+      "senior_citizen_filed": 3376738,
+      "women_filed": 3996247
     }
   },
   "levels": {
@@ -91,53 +91,53 @@
       "scope": "national",
       "page_updated_label": null,
       "pending": {
-        "total": 53480169,
-        "civil": 11267706,
-        "criminal": 42212463
+        "total": 53501605,
+        "civil": 11274854,
+        "criminal": 42226751
       },
       "last_month": {
         "instituted": {
-          "total": 2186651,
-          "civil": 313419,
-          "criminal": 1873232
+          "total": 2187228,
+          "civil": 313557,
+          "criminal": 1873671
         },
         "disposed": {
-          "total": 1293385,
-          "civil": 276459,
-          "criminal": 1016926
+          "total": 1293917,
+          "civil": 276547,
+          "criminal": 1017370
         },
-        "monthly_clearance_rate_pct": 59.15,
-        "net_backlog_change": 893266
+        "monthly_clearance_rate_pct": 59.16,
+        "net_backlog_change": 893311
       },
       "age_profile": {
         "under_1yr": {
-          "civil": 4992031,
-          "criminal": 18683425,
-          "total": 23675456,
+          "civil": 5004358,
+          "criminal": 18712087,
+          "total": 23716445,
           "pct_of_pending": 44
         },
         "y1_to_3": {
-          "civil": 2567419,
-          "criminal": 8268107,
-          "total": 10835526,
+          "civil": 2565186,
+          "criminal": 8262605,
+          "total": 10827791,
           "pct_of_pending": 20
         },
         "y3_to_5": {
-          "civil": 1414214,
-          "criminal": 4982463,
-          "total": 6396677,
+          "civil": 1412963,
+          "criminal": 4979881,
+          "total": 6392844,
           "pct_of_pending": 12
         },
         "y5_to_10": {
-          "civil": 1504678,
-          "criminal": 6447193,
-          "total": 7951871,
+          "civil": 1503452,
+          "criminal": 6443017,
+          "total": 7946469,
           "pct_of_pending": 15
         },
         "above_10yr": {
-          "civil": 789741,
-          "criminal": 3834163,
-          "total": 4623904,
+          "civil": 789272,
+          "criminal": 3832049,
+          "total": 4621321,
           "pct_of_pending": 9
         }
       },
@@ -146,17 +146,17 @@
         "pct_pending_over_5yr": 24
       },
       "litigants": {
-        "senior_citizen_filed": 3374396,
-        "women_filed": 3993917
+        "senior_citizen_filed": 3376738,
+        "women_filed": 3996247
       },
       "_raw": {
         "charts_args": [
-          "'6275675'",
-          "'23529038'",
-          "'29804713'",
-          "'11267706'",
-          "'42212463'",
-          "'53480169'",
+          "'6270496'",
+          "'23514664'",
+          "'29785160'",
+          "'11274854'",
+          "'42226751'",
+          "'53501605'",
           "''",
           "''",
           "''",
@@ -179,53 +179,53 @@
       "scope": "national",
       "page_updated_label": null,
       "pending": {
-        "total": 6545318,
-        "civil": 4528856,
-        "criminal": 2016462
+        "total": 6515938,
+        "civil": 4511858,
+        "criminal": 2004080
       },
       "last_month": {
         "instituted": {
           "total": 1,
           "civil": 1,
-          "criminal": 78
+          "criminal": 79
         },
         "disposed": {
           "total": 1,
           "civil": 1,
-          "criminal": 64
+          "criminal": 66
         },
         "monthly_clearance_rate_pct": 100,
         "net_backlog_change": 0
       },
       "age_profile": {
         "under_1yr": {
-          "civil": 1391717,
-          "criminal": 671959,
-          "total": 2063676,
-          "pct_of_pending": 32
+          "civil": 1386118,
+          "criminal": 664349,
+          "total": 2050467,
+          "pct_of_pending": 31
         },
         "y1_to_3": {
-          "civil": 775867,
-          "criminal": 335689,
-          "total": 1111556,
+          "civil": 771817,
+          "criminal": 334347,
+          "total": 1106164,
           "pct_of_pending": 17
         },
         "y3_to_5": {
-          "civil": 489819,
-          "criminal": 176767,
-          "total": 666586,
+          "civil": 487794,
+          "criminal": 176074,
+          "total": 663868,
           "pct_of_pending": 10
         },
         "y5_to_10": {
-          "civil": 910190,
-          "criminal": 344490,
-          "total": 1254680,
+          "civil": 907177,
+          "criminal": 342413,
+          "total": 1249590,
           "pct_of_pending": 19
         },
         "above_10yr": {
-          "civil": 961263,
-          "criminal": 487553,
-          "total": 1448816,
+          "civil": 958952,
+          "criminal": 486897,
+          "total": 1445849,
           "pct_of_pending": 22
         }
       },
@@ -239,12 +239,12 @@
       },
       "_raw": {
         "charts_args": [
-          "3137139",
-          "1344499",
-          "4481638",
-          "4528856",
-          "2016462",
-          "6545318",
+          "3125740",
+          "1339731",
+          "4465471",
+          "4511858",
+          "2004080",
+          "6515938",
           "''",
           "''",
           "''",
@@ -318,7 +318,7 @@
         "pendingAgewiseBarChart() call not found"
       ],
       "stale": true,
-      "as_of": "2026-12-22T08:53:48.791Z"
+      "as_of": "2026-12-23T08:46:59.612Z"
     }
   }
 }
